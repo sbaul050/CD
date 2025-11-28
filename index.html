@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba HTML - Básico</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Prueba HTML Básico</h1>
+    <p class="lead">Este es un archivo de prueba simple con HTML, CSS y JavaScript.</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Contenido de ejemplo</h2>
+      <p>Hola, este es un ejemplo para verificar que la página se carga correctamente.</p>
+      <button id="greetBtn">Mostrar saludo</button>
+      <p id="greeting" aria-live="polite" style="margin-top: 1rem;"></p>
+    </section>
+
+    <section>
+      <h2>Hora de carga</h2>
+      <p>La página fue cargada en: <span id="loadTime"></span></p>
+    </section>
+  </main>
+
+  <footer>
+    <small>Generado como archivo de prueba — 2025</small>
+  </footer>
+
+  <script>
+    // Mostrar la hora de carga
+    document.getElementById('loadTime').textContent = new Date().toLocaleString();
+
+    // Añadir interacción al botón
+    document.getElementById('greetBtn').addEventListener('click', function () {
+      const p = document.getElementById('greeting');
+      p.textContent = '¡Hola! Esto es una prueba básica de interacción con JavaScript.';
+    });
+  </script>
+</body>
+</html>
