@@ -4,7 +4,7 @@
   --bg: #f6f9ff;
   --card: #ffffff;
   --accent: #0066cc;
-  --muted: #555;
+  --muted: black;
 }
 
 *{box-sizing:border-box}
